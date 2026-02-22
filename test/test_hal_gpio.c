@@ -8,7 +8,6 @@
 void setUp(void) {
     // Before each test: Reset the mock environment if necessary.
     // In this case, since HAL_REG_Read/Write use static memory, we don't strictly need a reset,
-    // but it's good practice. For now, we'll keep it simple.
 }
 
 void tearDown(void) {
